@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T15:13:38.180Z",
-  "count": 260,
+  "updatedAt": "2026-12-16T09:24:49.320Z",
+  "count": 258,
   "items": [
     {
       "title": "[서울기록원] 전시 [어느 도시의 탑승록]",
@@ -1550,19 +1550,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=a89f526cd21041f2a1c9db0fb057945c&thumb=Y"
     },
     {
-      "title": "[노화랑]최병철 개인전 [숲은 빛나고 있다.]",
-      "category": "전시/미술",
-      "gu": "종로구",
-      "place": "노화랑 1,2층 전시장",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-15",
-      "isFree": true,
-      "fee": "무료",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160300&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=6e46e6f8f4384b759591ec214dbb14d6&thumb=Y"
-    },
-    {
       "title": "[서울시립 서서울미술관] 뉴미디어 국제전 《셰자드 다우드: 미래의 기억》",
       "category": "전시/미술",
       "gu": "금천구",
@@ -2109,19 +2096,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=733357ccc77b4b2fa63ae4b9a42a7209&thumb=Y"
     },
     {
-      "title": "서울오라토리오 특별연주회 [헨델 '메시야']",
-      "category": "클래식",
-      "gu": "강동구",
-      "place": "호원아트홀 대극장",
-      "startDate": "2026-12-15",
-      "endDate": "2026-12-15",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160234&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=dbc9d56edeaf431f9e2f671a5b4e1234&thumb=Y"
-    },
-    {
       "title": "[삼각산금암미술관] 빚음, 이음: 손이 지나간 자리",
       "category": "전시/미술",
       "gu": "은평구",
@@ -2601,6 +2575,32 @@
       "target": "서울도서관 회원",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160364&menuNo=200011",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=9781faed8c93410ea4a8f3ce40467fec&thumb=Y"
+    },
+    {
+      "title": "[서울시립 사진미술관] 《눈을 감으면》 전시 연계 프로그램 〈사진의 이웃들〉",
+      "category": "교육/체험",
+      "gu": "도봉구",
+      "place": "서울시립 사진미술관 4층 1교육실",
+      "startDate": "2026-12-19",
+      "endDate": "2027-04-04",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160495&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=0c6e356b8ec04fdca1a7a670698031ab&thumb=Y"
+    },
+    {
+      "title": "[미래한강본부] 2026 한강페스티벌-겨울 [Hangang River Festival-Winter]",
+      "category": "축제-기타",
+      "gu": "영등포구",
+      "place": "한강 수상과 4개 한강공원 일대 (여의도, 반포, 뚝섬, 망원한강공원)",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-27",
+      "isFree": true,
+      "fee": "무료(일부 프로그램 유료)",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160014&menuNo=200010",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=6bc584f1ebf24e798fbe27d71d2bf8a8&thumb=Y"
     }
   ]
 }

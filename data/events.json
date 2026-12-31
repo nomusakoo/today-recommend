@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T01:45:23.070Z",
-  "count": 228,
+  "updatedAt": "2026-12-31T01:28:35.875Z",
+  "count": 231,
   "items": [
     {
       "title": "[서울기록원] 전시 [어느 도시의 탑승록]",
@@ -55,6 +55,19 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=687b3c25e2e94dc9a9b8af5824a58ccc&thumb=Y"
     },
     {
+      "title": "[서울디자인재단] [해치와 나눔히어로] 장난감 기부, 나눔 체험",
+      "category": "교육/체험",
+      "gu": "성동구",
+      "place": "서울새활용플라자 1층 새활용하우스",
+      "startDate": "2026-01-02",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "무료",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=156555&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=0f77dbb41066453a9cf39fabf0b69b95&thumb=Y"
+    },
+    {
       "title": "[서울디자인재단] SUP 시민참여 프로그램 [자원순환 이야기]",
       "category": "교육/체험",
       "gu": "성동구",
@@ -79,19 +92,6 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=156558&menuNo=200009",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=6d22a5166ca244068a398ed32972e504&thumb=Y"
-    },
-    {
-      "title": "[서울디자인재단] [해치와 나눔히어로] 장난감 기부, 나눔 체험",
-      "category": "교육/체험",
-      "gu": "성동구",
-      "place": "서울새활용플라자 1층 새활용하우스",
-      "startDate": "2026-01-02",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "무료",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=156555&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=0f77dbb41066453a9cf39fabf0b69b95&thumb=Y"
     },
     {
       "title": "[DDP] Dream in Light",
@@ -120,19 +120,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=94d1c28647de4daf8f612b8fe830a020&thumb=Y"
     },
     {
-      "title": "[삼청각] 수요 상설 공연 [삼청일화예술단]",
-      "category": "국악",
-      "gu": "성북구",
-      "place": "삼청각 일화당",
-      "startDate": "2026-02-25",
-      "endDate": "2026-12-30",
-      "isFree": false,
-      "fee": "80,000원 (VAT 포함) 공연 및 식사 포함",
-      "target": "전체관람가",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=156402&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=8c585b9706324e5485f9c905b5f24bdc&thumb=Y"
-    },
-    {
       "title": "융(C. G. Jung)과 함께 읽는 회복의 12단계 대장정",
       "category": "교육/체험",
       "gu": "종로구",
@@ -159,19 +146,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=a8c296336d0f4398b55de07ad93424af&thumb=Y"
     },
     {
-      "title": "[서울시립과학관] 2026 고교탐구교실",
-      "category": "교육/체험",
-      "gu": "노원구",
-      "place": "서울시립과학관 1~4교육실",
-      "startDate": "2026-04-01",
-      "endDate": "2026-12-31",
-      "isFree": false,
-      "fee": "강좌 당 40만원",
-      "target": "고등학생(단체)",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=156520&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=147f27a87e86495ea0c95b94be1e0544&thumb=Y"
-    },
-    {
       "title": "[서울역사박물관] 2026년 [느낌있는 박물관] 중·고등학교 특수학급 기관 모집",
       "category": "교육/체험",
       "gu": "종로구",
@@ -183,6 +157,19 @@
       "target": "중ㆍ고등학교 특수학급 단체",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=156940&menuNo=200011",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=f76ba86eca1b43ff935a895f5017bcfd&thumb=Y"
+    },
+    {
+      "title": "[서울시립과학관] 2026 고교탐구교실",
+      "category": "교육/체험",
+      "gu": "노원구",
+      "place": "서울시립과학관 1~4교육실",
+      "startDate": "2026-04-01",
+      "endDate": "2026-12-31",
+      "isFree": false,
+      "fee": "강좌 당 40만원",
+      "target": "고등학생(단체)",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=156520&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=147f27a87e86495ea0c95b94be1e0544&thumb=Y"
     },
     {
       "title": "[서울시립 북서울미술관] 유휴공간 전시 [몸을 위한 간주곡 ― 소목장세미]",
@@ -222,19 +209,6 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=157655&menuNo=200008",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=edccc8857cfe4ac1886089adadae554e&thumb=Y"
-    },
-    {
-      "title": "[숙명여자대학교 정영양자수박물관] 이음-확장",
-      "category": "전시/미술",
-      "gu": "용산구",
-      "place": "숙명여자대학교 르네상스플라자 1층",
-      "startDate": "2026-05-04",
-      "endDate": "2026-12-30",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159358&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=52e233b5ee53432ba09471c9763c93ef&thumb=Y"
     },
     {
       "title": "[서울문화예술교육센터강북] 상설프로젝트 [일상의 무대] 체험 전시 및 연계 워크숍",
@@ -484,19 +458,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=c36577024a704afbb8e7cb5ffce68a71&thumb=Y"
     },
     {
-      "title": "[서울로봇인공지능과학관] 연장 운영 안내",
-      "category": "전시/미술",
-      "gu": "도봉구",
-      "place": "서울로봇인공지능과학관 1층 전시실만 해당(2~4층 제외)",
-      "startDate": "2026-09-02",
-      "endDate": "2026-12-30",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159433&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=d21cac153c15493cb42c13f03bcae1b2&thumb=Y"
-    },
-    {
       "title": "[서울식물원] 2026 서울식물원 기획전시 《다정한 균형: 서로를 비추는》 연계 어린이(가족) 대상 자율감상 프로그램 [마주 봄, 서로 봄: 식물원을 비추는 작품들]",
       "category": "교육/체험",
       "gu": "강서구",
@@ -549,17 +510,17 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=bf46f3934f5d426f9b8211394d72fbfb&thumb=Y"
     },
     {
-      "title": "[곰달래도서관] 2026년 4분기 정규강좌 안내",
+      "title": "[서울시어울림플라자] 문화예술관 10~12월 문화예술 프로그램",
       "category": "교육/체험",
       "gu": "강서구",
-      "place": "곰달래도서관 5층 문화강좌실 및 Zoom",
+      "place": "서울시 어울림플라자 B동 문화예술관",
       "startDate": "2026-10-01",
       "endDate": "2026-12-31",
       "isFree": false,
-      "fee": "상세정보 참조",
-      "target": "프로그램 별 상이",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159471&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=0cd599cefece45e6a5489bd1206f4761&thumb=Y"
+      "fee": "프로그램별 상이",
+      "target": "누구나(배리어프리)",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159344&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1c49cc561cef4731abb9340dc9f02654&thumb=Y"
     },
     {
       "title": "[마포구립서강도서관] 4분기/어린이갤러리 [단어수집가]",
@@ -575,30 +536,17 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=4812e8fcf8f64cbe8765b4d2fe8ebf3c&thumb=Y"
     },
     {
-      "title": "[서울시어울림플라자] 문화예술관 10~12월 문화예술 프로그램",
+      "title": "[곰달래도서관] 2026년 4분기 정규강좌 안내",
       "category": "교육/체험",
       "gu": "강서구",
-      "place": "서울시 어울림플라자 B동 문화예술관",
+      "place": "곰달래도서관 5층 문화강좌실 및 Zoom",
       "startDate": "2026-10-01",
       "endDate": "2026-12-31",
       "isFree": false,
-      "fee": "프로그램별 상이",
-      "target": "누구나(배리어프리)",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159344&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1c49cc561cef4731abb9340dc9f02654&thumb=Y"
-    },
-    {
-      "title": "[소마미술관] 국립현대미술관미술은행 소장품기획전 《군락: 여섯 개의 뜰》",
-      "category": "전시/미술",
-      "gu": "송파구",
-      "place": "소마미술관 2관 기획전시실",
-      "startDate": "2026-10-09",
-      "endDate": "2027-05-30",
-      "isFree": false,
-      "fee": "8,000원 / *단체(20명이상) 할인: 50%",
-      "target": "누구",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159729&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=5b75eb5a5d864fbeb0319b68bf2c9c20&thumb=Y"
+      "fee": "상세정보 참조",
+      "target": "프로그램 별 상이",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159471&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=0cd599cefece45e6a5489bd1206f4761&thumb=Y"
     },
     {
       "title": "군락: 여섯 개의 뜰 Cluster: Six Scenes",
@@ -612,6 +560,19 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160194&menuNo=200009",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=46c0302026f341548529839e511bd2be&thumb=Y"
+    },
+    {
+      "title": "[소마미술관] 국립현대미술관미술은행 소장품기획전 《군락: 여섯 개의 뜰》",
+      "category": "전시/미술",
+      "gu": "송파구",
+      "place": "소마미술관 2관 기획전시실",
+      "startDate": "2026-10-09",
+      "endDate": "2027-05-30",
+      "isFree": false,
+      "fee": "8,000원 / *단체(20명이상) 할인: 50%",
+      "target": "누구",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159729&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=5b75eb5a5d864fbeb0319b68bf2c9c20&thumb=Y"
     },
     {
       "title": "[답십리영화미디어아트센터] 2026 국립아시아문화전당재단 미디어아트 협력전시 [익숙한 세계, 낯선 감각]",
@@ -822,19 +783,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=884699b2396348d0a5502d3e7416f731&thumb=Y"
     },
     {
-      "title": "[청계천박물관] 도시의 경계, 중랑천",
-      "category": "전시/미술",
-      "gu": "성동구",
-      "place": "청계천박물관 기획전시실",
-      "startDate": "2026-11-17",
-      "endDate": "2027-03-28",
-      "isFree": true,
-      "fee": "무료",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160328&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e96dc05c1f0743608cb18f5b7d23d6ff&thumb=Y"
-    },
-    {
       "title": "[서울역사박물관] 다시 모은 조각들, 인사동의 시간",
       "category": "전시/미술",
       "gu": "종로구",
@@ -846,6 +794,19 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160152&menuNo=200009",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=03d0141078a04b3eb04e310436c5e1cc&thumb=Y"
+    },
+    {
+      "title": "[청계천박물관] 도시의 경계, 중랑천",
+      "category": "전시/미술",
+      "gu": "성동구",
+      "place": "청계천박물관 기획전시실",
+      "startDate": "2026-11-17",
+      "endDate": "2027-03-28",
+      "isFree": true,
+      "fee": "무료",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160328&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e96dc05c1f0743608cb18f5b7d23d6ff&thumb=Y"
     },
     {
       "title": "[서울백제어린이박물관] 특별전시 [DIMA: 아기 매머드 디마와 함께하는 빙하기 탐험]",
@@ -950,19 +911,6 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160260&menuNo=200009",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=d542a6a313664bb6bb2504ed4bbf103f&thumb=Y"
-    },
-    {
-      "title": "[금천문화재단] 10월 문화가 있는 날 [공연에서 살아남기]",
-      "category": "클래식",
-      "gu": "금천구",
-      "place": "금천구립금나래도서관",
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-30",
-      "isFree": true,
-      "fee": "무료",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=159903&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=8368265dbafe416cbded69ed43300bef&thumb=Y"
     },
     {
       "title": "[서울시립미술관 서소문본관] 요모조모 이슬기",
@@ -1095,19 +1043,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e6d2cc9336a24872bdbdc9e82a4143d4&thumb=Y"
     },
     {
-      "title": "[서울식물원] 정원지원실 기획전 「초록, 속」 12월 [베란다 캠핑]",
-      "category": "전시/미술",
-      "gu": "강서구",
-      "place": "서울식물원 식물문화센터 1층 정원지원실 (온실 출구 맞은편)",
-      "startDate": "2026-12-01",
-      "endDate": "2027-02-28",
-      "isFree": false,
-      "fee": "관람료 별도",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160531&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=589796c9f92f4a62a4027555f6e75dd3&thumb=Y"
-    },
-    {
       "title": "2026 서울로미디어캔버스 네 번째 전시",
       "category": "전시/미술",
       "gu": "중구",
@@ -1121,17 +1056,17 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=a9493d95f0ac49e2ae14b3f4bb71c9ef&thumb=Y"
     },
     {
-      "title": "서울, 소원을 남겨봐 [Seoul XR Festival]",
-      "category": "기타",
-      "gu": "종로구",
-      "place": "서울 전역 어디서나",
+      "title": "[서울식물원] 정원지원실 기획전 「초록, 속」 12월 [베란다 캠핑]",
+      "category": "전시/미술",
+      "gu": "강서구",
+      "place": "서울식물원 식물문화센터 1층 정원지원실 (온실 출구 맞은편)",
       "startDate": "2026-12-01",
-      "endDate": "2027-01-31",
-      "isFree": true,
-      "fee": "",
+      "endDate": "2027-02-28",
+      "isFree": false,
+      "fee": "관람료 별도",
       "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160397&menuNo=200013",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=5c7720ec4698444c8b9d96e6a4e983b5&thumb=Y"
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160531&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=589796c9f92f4a62a4027555f6e75dd3&thumb=Y"
     },
     {
       "title": "2026 김근태기념도서관 민주주의·인권 기획전 《동행: 함께 살아가기 위해》",
@@ -1147,6 +1082,19 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=2a3371a66bf740c8bc07077025542067&thumb=Y"
     },
     {
+      "title": "서울, 소원을 남겨봐 [Seoul XR Festival]",
+      "category": "기타",
+      "gu": "종로구",
+      "place": "서울 전역 어디서나",
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-31",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160397&menuNo=200013",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=5c7720ec4698444c8b9d96e6a4e983b5&thumb=Y"
+    },
+    {
       "title": "박생광 개인전 《색채의 기억》",
       "category": "전시/미술",
       "gu": "강남구",
@@ -1160,43 +1108,108 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=c4d5755a8b734c28b787cda39b50d9d4&thumb=Y"
     },
     {
-      "title": "서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
+      "title": "[중랑문화재단] 12월 한평갤러리 '이달의 작가' 김보람《요구의 계보_세대를 잇는 기대》",
       "category": "전시/미술",
-      "gu": "강남구",
-      "place": "서울시 강남구 가로수길 70-3, 아트강갤러리 1층, 2층",
+      "gu": "중랑구",
+      "place": "중랑아트센터 한평갤러리",
       "startDate": "2026-12-01",
       "endDate": "2026-12-31",
       "isFree": true,
       "fee": "",
       "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160192&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=df036d4e6ee34bcabb61889c7b0af7e9&thumb=Y"
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160598&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=29d30a5d5b084e3ab32ef3f7663c2777&thumb=Y"
     },
     {
-      "title": "[송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 12월 프로그램",
-      "category": "교육/체험",
-      "gu": "송파구",
-      "place": "송파 청년아티스트센터 1층",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "프로그램별 상이",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160242&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=74fdc0af0d374704a2ea0dc91ac300e2&thumb=Y"
-    },
-    {
-      "title": "[마포구립서강도서관] 12월/팟캐스트 서강도서관 피셜 73회 [소란한 속삭임]",
+      "title": "[구립증산도서관] 어린이열람실 12월 북큐레이션 [책을 읽으면 직업이 궁금해져!]",
       "category": "기타",
-      "gu": "마포구",
-      "place": "온라인 팟빵",
+      "gu": "은평구",
+      "place": "구립증산도서관 3층 어린이열람실",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "도서관 이용자 누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160398&menuNo=200013",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=8cd36e06ce8a4b50891606ac2aa37c06&thumb=Y"
+    },
+    {
+      "title": "[구립증산도서관] 테마로 즐기는 도서관 II - 12월 테마전시체험전 [고흥 유자 호랑이/제주 감귤 토끼]",
+      "category": "전시/미술",
+      "gu": "은평구",
+      "place": "구립증산도서관 지하 1층 북갤러리 및 3층 가족열람실",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "도서관 이용자 누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160430&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=793ebff76c6f4c9c867be3a5e592b17c&thumb=Y"
+    },
+    {
+      "title": "[구립증산도서관] 온라인 북큐레이션 [어른이를 위한 그림책] 12월 : 지금, 행복한가요?",
+      "category": "기타",
+      "gu": "은평구",
+      "place": "구립증산도서관 3층 가족열람실",
       "startDate": "2026-12-01",
       "endDate": "2026-12-31",
       "isFree": true,
       "fee": "",
       "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160434&menuNo=200013",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=458ee488cc06454ea46e0648295cf710&thumb=Y"
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160390&menuNo=200013",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=c4665a57d2bd413d97ed81dbd9dc386d&thumb=Y"
+    },
+    {
+      "title": "2026 서울갤러리에서 만난 산타마을",
+      "category": "축제-문화/예술",
+      "gu": "중구",
+      "place": "내 친구 서울 서울갤러리 (서울시청 지하 1·2층)",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160464&menuNo=200010",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=8727db9abcac4ca6a94f22531b100685&thumb=Y"
+    },
+    {
+      "title": "[서울문화예술교육센터 은평] 춤추는 라운지 겨울 특별 전시 《Dancing Flames : 손끝으로 추는 춤》",
+      "category": "전시/미술",
+      "gu": "은평구",
+      "place": "화~일 10:00~22:00 (월요일, 공휴일 휴관)",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "시민 누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160534&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=b40e4b7a05694bca96ade8e089186aee&thumb=Y"
+    },
+    {
+      "title": "[마포구립서강도서관] 12월 문화프로그램",
+      "category": "교육/체험",
+      "gu": "마포구",
+      "place": "마포구립서강도서관",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "프로그램별 상이",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160318&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1b832f5e7e5942ec966a083fb6f0513d&thumb=Y"
+    },
+    {
+      "title": "DDP 버스킹 12월 공연 일정 안내",
+      "category": "콘서트",
+      "gu": "중구",
+      "place": "DDP 어울림광장, 팔거리",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160501&menuNo=200008",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1951aa422dd74f678df9f033dcb71ca1&thumb=Y"
     },
     {
       "title": "[구립증산도서관] 가족열람실 12월 북큐레이션 [같이 놀자, 겨울]",
@@ -1225,108 +1238,17 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=3cdaa3621f0f4ac49da6f83667d4165b&thumb=Y"
     },
     {
-      "title": "[구립증산도서관] 테마로 즐기는 도서관 II - 12월 테마전시체험전 [고흥 유자 호랑이/제주 감귤 토끼]",
-      "category": "전시/미술",
-      "gu": "은평구",
-      "place": "구립증산도서관 지하 1층 북갤러리 및 3층 가족열람실",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "",
-      "target": "도서관 이용자 누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160430&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=793ebff76c6f4c9c867be3a5e592b17c&thumb=Y"
-    },
-    {
-      "title": "[마포구립서강도서관] 12월 문화프로그램",
+      "title": "[송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 12월 프로그램",
       "category": "교육/체험",
-      "gu": "마포구",
-      "place": "마포구립서강도서관",
+      "gu": "송파구",
+      "place": "송파 청년아티스트센터 1층",
       "startDate": "2026-12-01",
       "endDate": "2026-12-31",
       "isFree": true,
-      "fee": "",
-      "target": "프로그램별 상이",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160318&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1b832f5e7e5942ec966a083fb6f0513d&thumb=Y"
-    },
-    {
-      "title": "[중랑문화재단] 12월 한평갤러리 '이달의 작가' 김보람《요구의 계보_세대를 잇는 기대》",
-      "category": "전시/미술",
-      "gu": "중랑구",
-      "place": "중랑아트센터 한평갤러리",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "",
+      "fee": "프로그램별 상이",
       "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160598&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=29d30a5d5b084e3ab32ef3f7663c2777&thumb=Y"
-    },
-    {
-      "title": "2026 서울갤러리에서 만난 산타마을",
-      "category": "축제-문화/예술",
-      "gu": "중구",
-      "place": "내 친구 서울 서울갤러리 (서울시청 지하 1·2층)",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160464&menuNo=200010",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=8727db9abcac4ca6a94f22531b100685&thumb=Y"
-    },
-    {
-      "title": "DDP 버스킹 12월 공연 일정 안내",
-      "category": "콘서트",
-      "gu": "중구",
-      "place": "DDP 어울림광장, 팔거리",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160501&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1951aa422dd74f678df9f033dcb71ca1&thumb=Y"
-    },
-    {
-      "title": "[구립증산도서관] 온라인 북큐레이션 [어른이를 위한 그림책] 12월 : 지금, 행복한가요?",
-      "category": "기타",
-      "gu": "은평구",
-      "place": "구립증산도서관 3층 가족열람실",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160390&menuNo=200013",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=c4665a57d2bd413d97ed81dbd9dc386d&thumb=Y"
-    },
-    {
-      "title": "[구립증산도서관] 어린이열람실 12월 북큐레이션 [책을 읽으면 직업이 궁금해져!]",
-      "category": "기타",
-      "gu": "은평구",
-      "place": "구립증산도서관 3층 어린이열람실",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "",
-      "target": "도서관 이용자 누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160398&menuNo=200013",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=8cd36e06ce8a4b50891606ac2aa37c06&thumb=Y"
-    },
-    {
-      "title": "[서울문화예술교육센터 은평] 춤추는 라운지 겨울 특별 전시 《Dancing Flames : 손끝으로 추는 춤》",
-      "category": "전시/미술",
-      "gu": "은평구",
-      "place": "화~일 10:00~22:00 (월요일, 공휴일 휴관)",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "",
-      "target": "시민 누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160534&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=b40e4b7a05694bca96ade8e089186aee&thumb=Y"
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160242&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=74fdc0af0d374704a2ea0dc91ac300e2&thumb=Y"
     },
     {
       "title": "[구립증산도서관] 책 따라 걷는 도서관 - 12월 원화 전시 [크리스마스 선물]",
@@ -1355,17 +1277,30 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=b6f9f62a0d0e4a6d945b138bbf801a91&thumb=Y"
     },
     {
-      "title": "[중랑문화재단] 2026 중랑아트센터 [나대기 예술아카데미] 12월 프로그램",
-      "category": "교육/체험",
-      "gu": "중랑구",
-      "place": "중랑아트센터 프로그램실/시청각실",
+      "title": "[마포구립서강도서관] 12월/팟캐스트 서강도서관 피셜 73회 [소란한 속삭임]",
+      "category": "기타",
+      "gu": "마포구",
+      "place": "온라인 팟빵",
       "startDate": "2026-12-01",
-      "endDate": "2026-12-30",
-      "isFree": false,
-      "fee": "프로그램별 상이 (상세 내용 참조)",
-      "target": "성인",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160243&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=995aded4b66341a4858cba4ad9005f48&thumb=Y"
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160434&menuNo=200013",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=458ee488cc06454ea46e0648295cf710&thumb=Y"
+    },
+    {
+      "title": "서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
+      "category": "전시/미술",
+      "gu": "강남구",
+      "place": "서울시 강남구 가로수길 70-3, 아트강갤러리 1층, 2층",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160192&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=df036d4e6ee34bcabb61889c7b0af7e9&thumb=Y"
     },
     {
       "title": "JCC 건축탐방 : 안도 타다오 건축을 읽다",
@@ -1485,19 +1420,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=2ef3a26e2a4e43fa82e2a09c408b8993&thumb=Y"
     },
     {
-      "title": "[서울시립과학관] MarsQuake! 미스터리 실험실",
-      "category": "교육/체험",
-      "gu": "노원구",
-      "place": "서울시립과학관 3층 로비",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-31",
-      "isFree": false,
-      "fee": "팀당 3,000원",
-      "target": "초등학교 3학년 이상 ~ 성인",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160225&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=eab79200a1714d1aba14979f0da6c15c&thumb=Y"
-    },
-    {
       "title": "[상촌재] 주한체코문화원 협력 사업 [한옥에서 만난, Vanoce] 체코 크리스마스 오너먼트 전시",
       "category": "전시/미술",
       "gu": "종로구",
@@ -1511,17 +1433,17 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=c784b77f9f3946479c3728f59b31c8d8&thumb=Y"
     },
     {
-      "title": "[서울책보고] 2026 서울책보고 겨울 팝업 〈겨울밤 책방〉",
-      "category": "전시/미술",
-      "gu": "송파구",
-      "place": "서울책보고",
-      "startDate": "2026-12-08",
-      "endDate": "2027-02-28",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160632&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=2bd73e352bbd4919b14276ad94b3b4fd&thumb=Y"
+      "title": "[서울시립과학관] MarsQuake! 미스터리 실험실",
+      "category": "교육/체험",
+      "gu": "노원구",
+      "place": "서울시립과학관 3층 로비",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-31",
+      "isFree": false,
+      "fee": "팀당 3,000원",
+      "target": "초등학교 3학년 이상 ~ 성인",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160225&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=eab79200a1714d1aba14979f0da6c15c&thumb=Y"
     },
     {
       "title": "서울도시건축비엔날레 10주년 기념전시 [서울, 도시건축 교류의 중심이 되다]",
@@ -1535,6 +1457,19 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160505&menuNo=200009",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=4a76f7c512b74bf8a4e877bf2b194487&thumb=Y"
+    },
+    {
+      "title": "[서울책보고] 2026 서울책보고 겨울 팝업 〈겨울밤 책방〉",
+      "category": "전시/미술",
+      "gu": "송파구",
+      "place": "서울책보고",
+      "startDate": "2026-12-08",
+      "endDate": "2027-02-28",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160632&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=2bd73e352bbd4919b14276ad94b3b4fd&thumb=Y"
     },
     {
       "title": "[서울시립 남서울미술관] 적응의 역학",
@@ -1602,19 +1537,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=b3b47a036a7d44eaaa434255d8601e3b&thumb=Y"
     },
     {
-      "title": "한강 나이트 사우나 (2026 서울윈터페스티벌)",
-      "category": "교육/체험",
-      "gu": "광진구",
-      "place": "뚝섬한강공원 청담대교 하부 (자양역 2번 출구 앞)",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-31",
-      "isFree": true,
-      "fee": "",
-      "target": "만 14세 이상",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160599&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=35c4ca1540604d07bd6abd1ad79c85ee&thumb=Y"
-    },
-    {
       "title": "[성동문화재단] 성수아뜰리에 연말기획전시 《겨울, 서로의 온기가 되는 풍경》",
       "category": "전시/미술",
       "gu": "성동구",
@@ -1626,6 +1548,19 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160580&menuNo=200009",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=2a89bcedd5c04eeb819c1fa98d8eb2da&thumb=Y"
+    },
+    {
+      "title": "한강 나이트 사우나 (2026 서울윈터페스티벌)",
+      "category": "교육/체험",
+      "gu": "광진구",
+      "place": "뚝섬한강공원 청담대교 하부 (자양역 2번 출구 앞)",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-31",
+      "isFree": true,
+      "fee": "",
+      "target": "만 14세 이상",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160599&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=35c4ca1540604d07bd6abd1ad79c85ee&thumb=Y"
     },
     {
       "title": "[서울로봇인공지능과학관] 안데르센 인사이드 아웃: 로봇과 동화의 만남",
@@ -1808,19 +1743,6 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160365&menuNo=200009",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e81caf15ae7e426bace5ce63bbd2a59a&thumb=Y"
-    },
-    {
-      "title": "[세종문화회관] 2026 유니버설발레단 [호두까기인형]",
-      "category": "무용",
-      "gu": "종로구",
-      "place": "세종대극장",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-30",
-      "isFree": false,
-      "fee": "VIP석 140,000원 R석 120,000원 S석 90,000원 A석 60,000원 B석 30,000원",
-      "target": "4세 이상 관람 가능 (2022년 포함 이전 출생자)",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160419&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=61644780b439412a9e47ebf4dac8d452&thumb=Y"
     },
     {
       "title": "[충무아트센터] 에베레스트:최초의 등정 1953",
@@ -2057,17 +1979,17 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=68b736462eca4e3e9d18e225584b04d0&thumb=Y"
     },
     {
-      "title": "주석모음집 《전시라고 하긴》",
+      "title": "[윌로우 하우스] 박지현 작가 초대전",
       "category": "전시/미술",
-      "gu": "종로구",
-      "place": "주석모음집",
-      "startDate": "2026-12-22",
-      "endDate": "2026-12-30",
+      "gu": "동작구",
+      "place": "유한양행 윌로우 하우스 파빌리온",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-21",
       "isFree": true,
       "fee": "",
       "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160676&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=c4af2a3e41e34a5691b92cf974b266ec&thumb=Y"
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160691&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=a03173b0c3f44459b34166a6c0c3cbef&thumb=Y"
     },
     {
       "title": "[미림아트갤러리] 2026 한국템플드로잉협회 제2회 협회전",
@@ -2083,19 +2005,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=33f1653be85d4a40a229c17196625b6e&thumb=Y"
     },
     {
-      "title": "이성건 개인전 《개운》",
-      "category": "전시/미술",
-      "gu": "용산구",
-      "place": "소슬금 갤러리, 신흥로 20길 17 1층",
-      "startDate": "2026-12-23",
-      "endDate": "2027-01-03",
-      "isFree": true,
-      "fee": "없음",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160642&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=6046c1b5305d41afa480e89aa0ba76c5&thumb=Y"
-    },
-    {
       "title": "김수진 개인전 《보이지 않는 시간들》",
       "category": "전시/미술",
       "gu": "종로구",
@@ -2107,6 +2016,19 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160674&menuNo=200009",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=5f762fa9cedb442f9e257e377deea0a8&thumb=Y"
+    },
+    {
+      "title": "이성건 개인전 《개운》",
+      "category": "전시/미술",
+      "gu": "용산구",
+      "place": "소슬금 갤러리, 신흥로 20길 17 1층",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-03",
+      "isFree": true,
+      "fee": "없음",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160642&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=6046c1b5305d41afa480e89aa0ba76c5&thumb=Y"
     },
     {
       "title": "2026 서울윈터페스티벌 [윈터 스테이지]",
@@ -2122,108 +2044,17 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=d12b80ebbb834cc58a5894fcae502e52&thumb=Y"
     },
     {
-      "title": "환상(Phantasy): 내면의 거울",
+      "title": "최소이 개인전 및 워크숍 《주관적 움직임》 | Soi Choi Solo Exhibition and Workshop [Subjective Movement]",
       "category": "전시/미술",
       "gu": "마포구",
-      "place": "갤러리 지하",
-      "startDate": "2026-12-24",
-      "endDate": "2026-12-30",
+      "place": "탈영역우정국",
+      "startDate": "2026-12-27",
+      "endDate": "2027-01-02",
       "isFree": true,
       "fee": "",
       "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160623&menuNo=200009",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=adecb73385cd40529f5670ae6683ee5a&thumb=Y"
-    },
-    {
-      "title": "첼리스트 제임스 김 리사이틀 [첼로의 노래]",
-      "category": "클래식",
-      "gu": "종로구",
-      "place": "아트센터 림 아트홀 (지하2층)",
-      "startDate": "2026-12-29",
-      "endDate": "2026-12-30",
-      "isFree": false,
-      "fee": "전석 50,000원 학생, 장애인 할인 30%",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160615&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=4bbe9daa1efc464ebbb4fed4ef1db497&thumb=Y"
-    },
-    {
-      "title": "[구립증산도서관] 개관 시간 연장 지원 사업 [책이랑 뚝딱! 공방] 12월",
-      "category": "교육/체험",
-      "gu": "은평구",
-      "place": "3층 어린이열람실",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "isFree": true,
-      "fee": "",
-      "target": "어린이열람실 이용자 누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160663&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=925c77f8ce1e4722aa1a85619f443b0b&thumb=Y"
-    },
-    {
-      "title": "수요문학광장 : 도종환 시인의 [삶과 시]",
-      "category": "교육/체험",
-      "gu": "중구",
-      "place": "문학의집·서울 산림문학관",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160438&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=e9d3a1b2de2843f998a84505985cc5a6&thumb=Y"
-    },
-    {
-      "title": "Dear you : 한 해의 끝에서, 나에게 보내는 초대장",
-      "category": "클래식",
-      "gu": "성동구",
-      "place": "서울북카페 센버스 (성수동2가 278-35)",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "isFree": false,
-      "fee": "자유석 30,000원",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160453&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=dead9026658246aba2ec96182e3661cf&thumb=Y"
-    },
-    {
-      "title": "[성동문화재단] 2026 송년 콘서트 [고마웠어, 올해도!]",
-      "category": "콘서트",
-      "gu": "성동구",
-      "place": "소월아트홀",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "isFree": false,
-      "fee": "전석3만원 (성동구민 1만5천원)",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160341&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=6f5a227ef95c4bbdada5e3a8174d20c9&thumb=Y"
-    },
-    {
-      "title": "[구립증산도서관] 12월 책 읽어주는 사서 [수요일은 책이랑 쑥쑥]",
-      "category": "교육/체험",
-      "gu": "은평구",
-      "place": "구립증산도서관 3층 가족열람실",
-      "startDate": "2026-12-30",
-      "endDate": "2026-12-30",
-      "isFree": true,
-      "fee": "",
-      "target": "4~7세 유아 누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160662&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1935f5ff4992453aa426aa48c84efd52&thumb=Y"
-    },
-    {
-      "title": "[DDP] 서울라이트 DDP : 새해맞이 카운트다운",
-      "category": "축제-시민화합",
-      "gu": "중구",
-      "place": "DDP 어울림광장 및 전면부",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-01",
-      "isFree": true,
-      "fee": "",
-      "target": "누구나",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160664&menuNo=200010",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=040509ab67ac43a3b529364285b90693&thumb=Y"
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160688&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=f3456f01a70a49eeab0399ccbec2b8b0&thumb=Y"
     },
     {
       "title": "2026 제야의 종 타종행사",
@@ -2237,6 +2068,19 @@
       "target": "누구나",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160382&menuNo=200010",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=442637f3af7f4a608175c804e05ada61&thumb=Y"
+    },
+    {
+      "title": "[DDP] 서울라이트 DDP : 새해맞이 카운트다운",
+      "category": "축제-시민화합",
+      "gu": "중구",
+      "place": "DDP 어울림광장 및 전면부",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160664&menuNo=200010",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=040509ab67ac43a3b529364285b90693&thumb=Y"
     },
     {
       "title": "2027 New Year Eve Jam Session (그루브)",
@@ -2328,6 +2172,45 @@
       "target": "7세 이상 관람 가능 (2020년 포함 이전 출생자)",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160475&menuNo=200008",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ac10498a4cfa43bfbe13faabbae2988d&thumb=Y"
+    },
+    {
+      "title": "조유리 바이올린 독주회 - 베토벤 소나타 전곡 시리즈 III",
+      "category": "독주/독창회",
+      "gu": "종로구",
+      "place": "세종체임버홀",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-02",
+      "isFree": false,
+      "fee": "전석 30,000원",
+      "target": "7세 이상 관람 가능 (2020년 포함 이전 출생자)",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160696&menuNo=200008",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=7bed5b7a35de4d97af5233b16291d1b8&thumb=Y"
+    },
+    {
+      "title": "[김근태기념도서관] 《동행: 함께 살아가기 위해》 전시 연계프로그램 [작가와의 대화×신수와]",
+      "category": "교육/체험",
+      "gu": "도봉구",
+      "place": "김근태기념도서관 2층 공간, 마루",
+      "startDate": "2027-01-03",
+      "endDate": "2027-01-03",
+      "isFree": true,
+      "fee": "",
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160686&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=12201041b23c475aa92d15864b4b20b5&thumb=Y"
+    },
+    {
+      "title": "2027 새해맞이 특별전 [황금문살에 비친 세상 전]",
+      "category": "전시/미술",
+      "gu": "종로구",
+      "place": "마그마숲 서울본부 (서울시 종로구 백석동길 300, 지층2호)",
+      "startDate": "2027-01-04",
+      "endDate": "2027-02-03",
+      "isFree": true,
+      "fee": "무료(사전 예약제)",
+      "target": "누구나 (사전 예약제)",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160692&menuNo=200009",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=4418cda9692b438588c44dae3aefa4b1&thumb=Y"
     },
     {
       "title": "TNO TRIO 정기연주회",
@@ -2499,19 +2382,6 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=63916726906c488cbe08ad40791e8ba8&thumb=Y"
     },
     {
-      "title": "[서울시립교향악단] 2027 서울시향 신년 음악회",
-      "category": "클래식",
-      "gu": "송파구",
-      "place": "롯데콘서트홀",
-      "startDate": "2027-01-09",
-      "endDate": "2027-01-09",
-      "isFree": false,
-      "fee": "R 120,000원 S 90,000원 A 60,000원 B 40,000원 C 20,000원",
-      "target": "초등학생 이상 관람가",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160603&menuNo=200008",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=9feb93bf76c44efea31c95be3db9fa19&thumb=Y"
-    },
-    {
       "title": "루시어콘서트 '최문석' : 노마드 루시어, 브림의 나라에서",
       "category": "클래식",
       "gu": "서초구",
@@ -2525,17 +2395,43 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=05ec58cd73b24565b4a60ac1be8f2a95&thumb=Y"
     },
     {
-      "title": "[마포구립서강도서관] 1월/어린이메이킹 [행복맘껏time] 두 번째 일요일은 해봄공간 오픈데이",
-      "category": "교육/체험",
-      "gu": "마포구",
-      "place": "마포구립서강도서관 4층 어린이자료실 해봄",
-      "startDate": "2027-01-10",
-      "endDate": "2027-01-10",
+      "title": "[윌로우 하우스] 동작음악협회 윈드오케스트라 신년음악회",
+      "category": "클래식",
+      "gu": "동작구",
+      "place": "유한양행 윌로우 하우스 파빌리온",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
       "isFree": true,
       "fee": "",
-      "target": "초등1-6학년 해봄이와 양육자",
-      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160653&menuNo=200011",
-      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=49de29fe6d3f4924b2adb768e3122874&thumb=Y"
+      "target": "누구나",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160690&menuNo=200008",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=de0441de4060400bb8c458b5e538bee5&thumb=Y"
+    },
+    {
+      "title": "[김근태기념도서관] 《동행: 함께 살아가기 위해》 전시 연계프로그램 [말과 몸이 함께 걷는 길]",
+      "category": "교육/체험",
+      "gu": "도봉구",
+      "place": "김근태기념도서관 2층 공간, 마루",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "isFree": true,
+      "fee": "",
+      "target": "가족",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160687&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=70e2254e5dcb4142b0f93e6bb4813eec&thumb=Y"
+    },
+    {
+      "title": "[서울시립교향악단] 2027 서울시향 신년 음악회",
+      "category": "클래식",
+      "gu": "송파구",
+      "place": "롯데콘서트홀",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "isFree": false,
+      "fee": "R 120,000원 S 90,000원 A 60,000원 B 40,000원 C 20,000원",
+      "target": "초등학생 이상 관람가",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160603&menuNo=200008",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=9feb93bf76c44efea31c95be3db9fa19&thumb=Y"
     },
     {
       "title": "박희연 귀국 피아노 독주회",
@@ -2551,6 +2447,19 @@
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=d1302ea6fcb24bd2befec2f53603e4e7&thumb=Y"
     },
     {
+      "title": "[마포구립서강도서관] 1월/어린이메이킹 [행복맘껏time] 두 번째 일요일은 해봄공간 오픈데이",
+      "category": "교육/체험",
+      "gu": "마포구",
+      "place": "마포구립서강도서관 4층 어린이자료실 해봄",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "isFree": true,
+      "fee": "",
+      "target": "초등1-6학년 해봄이와 양육자",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160653&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=49de29fe6d3f4924b2adb768e3122874&thumb=Y"
+    },
+    {
       "title": "[서울생활사박물관] 2027년 겨울방학 교육 우리는 박물관 학예연구사(중학생)",
       "category": "교육/체험",
       "gu": "노원구",
@@ -2562,6 +2471,19 @@
       "target": "청소년(중학생 1~3학년)",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160517&menuNo=200011",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=a51ff5a1847b4c7ca1be1a1e6785d0f6&thumb=Y"
+    },
+    {
+      "title": "[구립증산도서관] 제37회 겨울독서교실 [따끈따끈 겨울방학]",
+      "category": "교육/체험",
+      "gu": "은평구",
+      "place": "지하 문화강좌실",
+      "startDate": "2027-01-11",
+      "endDate": "2027-01-14",
+      "isFree": true,
+      "fee": "",
+      "target": "10~12세 아동 16명",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160689&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ea1e35a6308c42a7afc7fe7fd002caea&thumb=Y"
     },
     {
       "title": "근화원 겨울방학 특별기획 [마음 성장 캠프]",
@@ -2601,6 +2523,84 @@
       "target": "예비중1 ~ 중3학년",
       "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160514&menuNo=200011",
       "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=d11d178148b746dd833bc163d291ffa9&thumb=Y"
+    },
+    {
+      "title": "[성동문화재단] 성동구립도서관 겨울독서교실 [K-컬처 한바퀴]",
+      "category": "교육/체험",
+      "gu": "성동구",
+      "place": "성동구 구립도서관",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-15",
+      "isFree": true,
+      "fee": "무료",
+      "target": "어린이",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160646&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=ea76e51abb67466296f92ea920ab5fe4&thumb=Y"
+    },
+    {
+      "title": "피아니스트 방지윤의 음악노트 시리즈 I",
+      "category": "클래식",
+      "gu": "종로구",
+      "place": "세종체임버홀",
+      "startDate": "2027-01-12",
+      "endDate": "2027-01-12",
+      "isFree": false,
+      "fee": "전석 20,000원",
+      "target": "7세 이상 관람 가능 (2020년 포함 이전 출생자)",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160697&menuNo=200008",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=3f4106910ee14d7984c3eb714c2e69cb&thumb=Y"
+    },
+    {
+      "title": "[마포구립서강도서관] 1-2월 / 어린이 읽는 인간 호모부커스 [시튼 동물기]",
+      "category": "교육/체험",
+      "gu": "마포구",
+      "place": "마포구립서강도서관 4층 어린이자료실 해봄",
+      "startDate": "2027-01-13",
+      "endDate": "2027-02-10",
+      "isFree": true,
+      "fee": "",
+      "target": "초등학교 4~5학년(2015~2016년생) 8명",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160560&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=de87f8e8fe4c41ddbe7242cf96a0af69&thumb=Y"
+    },
+    {
+      "title": "[서울생활사박물관] 2027년 겨울방학 교육 프로그램 [조각조각 가족이야기 엮기]",
+      "category": "교육/체험",
+      "gu": "노원구",
+      "place": "서울생활사박물관",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-22",
+      "isFree": true,
+      "fee": "",
+      "target": "초등학생 동반 가족(회당 10가족 20명 내외)",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160520&menuNo=200011",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=6d9cb40e53984e2d97733de9a2b0d25c&thumb=Y"
+    },
+    {
+      "title": "The Mission: K",
+      "category": "뮤지컬/오페라",
+      "gu": "종로구",
+      "place": "세종문화회관 세종대극장",
+      "startDate": "2027-01-13",
+      "endDate": "2027-01-17",
+      "isFree": false,
+      "fee": "VIP석 170,000원 R석 150,000원 S석 130,000원 A석 100,000원 B석 70,000원",
+      "target": "초등학생 이상 관람 가능 (2020년 포함 이전 출생자)",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160617&menuNo=200008",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=1b96497b46f6422ca629b4031265fea3&thumb=Y"
+    },
+    {
+      "title": "[서울시립교향악단] 2027 얍 판 츠베덴의 베토벤 '영웅' ① ②",
+      "category": "클래식",
+      "gu": "송파구",
+      "place": "롯데콘서트홀",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-15",
+      "isFree": false,
+      "fee": "R 120,000원 S 90,000원 A 60,000원 B 40,000원 C 20,000원",
+      "target": "초등학생 이상 관람가",
+      "link": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=160602&menuNo=200008",
+      "image": "https://culture.seoul.go.kr/cmmn/file/getImage.do?atchFileId=43d1cb05d60a4a7aa8bcefb58acfd970&thumb=Y"
     }
   ]
 }
